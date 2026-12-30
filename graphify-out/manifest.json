@@ -1,0 +1,68 @@
+{
+  ".github/copilot-instructions.md": {
+    "mtime": 1798583910.6439016,
+    "seen": 1798590345.720298,
+    "ast_hash": "0322178cda7f9e3b46258e72a51cd549",
+    "semantic_hash": "0322178cda7f9e3b46258e72a51cd549"
+  },
+  "README.md": {
+    "mtime": 1798583121.477388,
+    "seen": 1798590345.720298,
+    "ast_hash": "7e108bec63aac83a1fdf1512d5c699ae",
+    "semantic_hash": "7e108bec63aac83a1fdf1512d5c699ae"
+  },
+  "entregas/README.md": {
+    "mtime": 1798579430.247883,
+    "seen": 1798590345.720298,
+    "ast_hash": "b8dd58a07279077789928fc3d1558199",
+    "semantic_hash": "b8dd58a07279077789928fc3d1558199"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
+    "mtime": 1798579430.3590941,
+    "seen": 1798590345.720298,
+    "ast_hash": "d72a3c599380a42c87c2c7ebbd06ebc9",
+    "semantic_hash": "d72a3c599380a42c87c2c7ebbd06ebc9"
+  },
+  "entregas/entrega-02-seguridad-web/README.md": {
+    "mtime": 1798579430.4932692,
+    "seen": 1798590345.720298,
+    "ast_hash": "22e6747452a1981ef116e28263ecb1dc",
+    "semantic_hash": "22e6747452a1981ef116e28263ecb1dc"
+  },
+  "entregas/entrega-03-seguridad-bases-datos/README.md": {
+    "mtime": 1798579430.6375082,
+    "seen": 1798590345.720298,
+    "ast_hash": "d83c5ce276be6c72091ff849012f158c",
+    "semantic_hash": "d83c5ce276be6c72091ff849012f158c"
+  },
+  "entregas/entrega-04-redes-y-propuesta-final/README.md": {
+    "mtime": 1798579430.7809165,
+    "seen": 1798590345.720298,
+    "ast_hash": "87978d027925a8649067653cb3780d06",
+    "semantic_hash": "87978d027925a8649067653cb3780d06"
+  },
+  "guia/INSTRUCCIONES_BASE_ESTUDIANTES.md": {
+    "mtime": 1798589002.978086,
+    "seen": 1798590345.720298,
+    "ast_hash": "16871b29f020268974ef765212f3475d",
+    "semantic_hash": "16871b29f020268974ef765212f3475d"
+  },
+  "guia/INSTRUCCIONES_ENTREGA_01_ESTUDIANTES.md": {
+    "mtime": 1798579430.113152,
+    "seen": 1798590345.720298,
+    "ast_hash": "47ebd46217d1c855701870e1d99f1e8e",
+    "semantic_hash": "47ebd46217d1c855701870e1d99f1e8e"
+  },
+  "guia/README.md": {
+    "mtime": 1798583121.50318,
+    "seen": 1798590345.720298,
+    "ast_hash": "db5924260949c937fb2a8c6a1dbd91de",
+    "semantic_hash": "db5924260949c937fb2a8c6a1dbd91de"
+  },
+  "guia/Guia_Practicas_01_Seguridad_Informatica.pdf": {
+    "mtime": 1798582647.1700213,
+    "seen": 1798590345.720298,
+    "ast_hash": "081ae94609386aaec2832a2e6e002f77",
+    "semantic_hash": "081ae94609386aaec2832a2e6e002f77"
+  }
+}
