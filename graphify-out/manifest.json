@@ -6,9 +6,9 @@
     "semantic_hash": "0322178cda7f9e3b46258e72a51cd549"
   },
   "README.md": {
-    "mtime": 1798590365.113308,
-    "seen": 1798592346.5694225,
-    "ast_hash": "6d872cd41d9515950ccaad34331cb79b",
+    "mtime": 1798754805.544955,
+    "seen": 1798754901.9845946,
+    "ast_hash": "3f7e9e700201303e35f91b55a12dfc56",
     "semantic_hash": ""
   },
   "entregas/README.md": {
@@ -18,10 +18,10 @@
     "semantic_hash": "b8dd58a07279077789928fc3d1558199"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1798579430.3590941,
-    "seen": 1798590345.720298,
-    "ast_hash": "d72a3c599380a42c87c2c7ebbd06ebc9",
-    "semantic_hash": "d72a3c599380a42c87c2c7ebbd06ebc9"
+    "mtime": 1798754826.7138543,
+    "seen": 1798754901.9845946,
+    "ast_hash": "b42823c4cdf426432873f40fbd0e85ad",
+    "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
     "mtime": 1798579430.4932692,
@@ -48,8 +48,8 @@
     "semantic_hash": "16871b29f020268974ef765212f3475d"
   },
   "guia/INSTRUCCIONES_ENTREGA_01_ESTUDIANTES.md": {
-    "mtime": 1798592496.0550094,
-    "seen": 1798592779.8216555,
+    "mtime": 1798620960.7013042,
+    "seen": 1798754901.9845946,
     "ast_hash": "648b86388645dad0bbbcc4cb060a5ef5",
     "semantic_hash": ""
   },
@@ -64,5 +64,107 @@
     "seen": 1798590345.720298,
     "ast_hash": "081ae94609386aaec2832a2e6e002f77",
     "semantic_hash": "081ae94609386aaec2832a2e6e002f77"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/PROPUESTA_ENTREGA_01.md": {
+    "mtime": 1798667278.5807488,
+    "seen": 1798754901.9845946,
+    "ast_hash": "b29144f264b01f2c7982adbfefcb50be",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01.md": {
+    "mtime": 1798670656.3054218,
+    "seen": 1798754901.9845946,
+    "ast_hash": "e58ec3656460e060cebcedf553f2a1d2",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/01_fuentes_contexto_manta_2026_11.md": {
+    "mtime": 1798666901.116897,
+    "seen": 1798754901.9845946,
+    "ast_hash": "6db6b0972d33595aa4425f81fd8b5842",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_estructura_organica_y_base_legal.md": {
+    "mtime": 1798620162.106006,
+    "seen": 1798754901.9845946,
+    "ast_hash": "0a4c5fe598b8b00d8c13c269d4b0ce17",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/02_inventario_y_clasificacion_activos_cid.md": {
+    "mtime": 1798620907.5584605,
+    "seen": 1798754901.9845946,
+    "ast_hash": "3b3c173dafb1357e45ce253177104483",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md": {
+    "mtime": 1798666901.1725373,
+    "seen": 1798754901.9845946,
+    "ast_hash": "d5ddd8d1e1789b661f05477fa93e4843",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_servicios_y_activos_potenciales.md": {
+    "mtime": 1798620162.181127,
+    "seen": 1798754901.9845946,
+    "ast_hash": "af5bc4c1e27b9cafe7b4e708f4227248",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/04_tablas_controles_y_matriz_riesgos.md": {
+    "mtime": 1798669784.6832113,
+    "seen": 1798754901.9845946,
+    "ast_hash": "0352202976b78e3e7050ee3b9f8b13e1",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/05_registro_procedencia_datos.md": {
+    "mtime": 1798666901.143929,
+    "seen": 1798754901.9845946,
+    "ast_hash": "d667e6d052fa1b4443ed7997ba9366e5",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/06_catalogo_fuentes_publicas.md": {
+    "mtime": 1798620162.2513292,
+    "seen": 1798754901.9845946,
+    "ast_hash": "574afeb78f8047c9f3a0e4f211e755f3",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_EXPOSICION_AVANCE_01.md": {
+    "mtime": 1798754528.9533286,
+    "seen": 1798754901.9845946,
+    "ast_hash": "211ba41c099aae0dd74f7bf1a49f0940",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.md": {
+    "mtime": 1798669805.5020366,
+    "seen": 1798754901.9845946,
+    "ast_hash": "42017f5c8acf6a9359da7e2c9f457a93",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01.pdf": {
+    "mtime": 1798754227.3631887,
+    "seen": 1798754901.9845946,
+    "ast_hash": "e4271865c1b4a84d425fd20a37739696",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/fuentes-publicas/GAD_Manta_organigrama_publico_2025.pdf": {
+    "mtime": 1798619008.7304034,
+    "seen": 1798754901.9845946,
+    "ast_hash": "85ba9e0c57adecef6a083bce2a13020c",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/presentacion/DIAPOSITIVAS_AVANCE_01.pdf": {
+    "mtime": 1798670571.3712437,
+    "seen": 1798754901.9845946,
+    "ast_hash": "faa17eab3203b07125466aae2d0c0eb0",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/diagrama_entorno_manta_academico.png": {
+    "mtime": 1798667470.3452213,
+    "seen": 1798754901.9845946,
+    "ast_hash": "59ce303b59a201f718d6d4b280aa1ccc",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/mapa_calor_riesgos_5x5.png": {
+    "mtime": 1798667209.6151626,
+    "seen": 1798754901.9845946,
+    "ast_hash": "36d5c77e02578a4f532db8fd2af79afe",
+    "semantic_hash": ""
   }
 }
