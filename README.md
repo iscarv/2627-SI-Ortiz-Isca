@@ -4,14 +4,14 @@ Repositorio base de la asignatura **Seguridad Informática (UEA-L-UFPTI-015)**.
 
 ## Estado del proyecto
 
-- [ ] Organización real o ficticia por definir
-- [ ] Casos técnicos aún no desarrollados
-- [ ] Entrega 01 sin iniciar contenido técnico
+- [x] Caso de estudio propuesto y aprobado por el estudiante: GAD Municipal del Cantón Manta (aceptación docente por confirmar)
+- [ ] Entregas técnicas posteriores aún no desarrolladas
+- [x] Evidencias académicas de las secciones 1–3 de la Entrega 01 preparadas para revisión
 - [x] Repositorio estructurado
 - [x] PDF oficial incorporado en `guia/`
 - [x] Memoria Graphify instalada
 
-> Esta es una fase de preparación. No se han realizado actividades técnicas ni se ha elegido una organización hasta que se apruebe el caso de estudio.
+> El caso de estudio es una institución real analizada mediante fuentes públicas. La aceptación del docente está pendiente. No se han realizado pruebas ni actividades sobre infraestructura real; los componentes internos y riesgos de la Entrega 01 son hipotéticos.
 
 ## Ficha de la asignatura
 
@@ -96,4 +96,4 @@ Draw.io, Lucidchart, Visio, PowerPoint, Canva, Cisco Packet Tracer, GNS3, EVE-NG
 
 ## Próximo paso
 
-Elegir una organización ficticia o un caso real anonimizado y aprobar su descripción antes de empezar a generar las evidencias técnicas de la Entrega 01.
+Revisar el informe y las diapositivas exportados, sus fuentes Markdown y el guion; confirmar con el docente que acepta la institución real bajo la Opción C. El enlace al video está incluido en el README de la Entrega 01; comprobar que el repositorio público abra sin iniciar sesión antes de enviar.
